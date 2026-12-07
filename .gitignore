@@ -27,3 +27,4 @@ terraform.rc
 *.tfplan
 
 mykey
+mykey.*
